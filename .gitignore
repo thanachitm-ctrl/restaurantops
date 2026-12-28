@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# local databases
+.pglite/
+
+# env
+.env
+.env.*
+
+# logs and caches
+*.log
+*.tsbuildinfo
+.DS_Store
